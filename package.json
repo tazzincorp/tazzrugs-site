@@ -1,0 +1,9 @@
+{
+  "name": "tazzrugs-site",
+  "private": true,
+  "version": "0.7.0",
+  "description": "TAZZRUGS v007 symmetrical, compact, performance-first editable storefront staging package",
+  "dependencies": {
+    "@netlify/blobs": "11.1.9"
+  }
+}
