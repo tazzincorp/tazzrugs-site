@@ -1,0 +1,52 @@
+/* TAZZRUGS process section: yarn-edge boxes with letter-by-letter color sweep (2026-12-19) */
+#process .thread{align-items:start}
+#process .thread-step{position:relative;min-height:0!important;border:0!important;border-radius:.65rem;background:rgba(12,15,26,.8);padding:.8rem .9rem .85rem;display:block;text-align:left;overflow:visible}
+#process .thread-step>span.yarn-num{display:block;font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:1.55rem;line-height:1.1;margin:0 0 .3rem;color:#fff}
+#process .thread-step h3{font-family:'Montserrat',Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:.8rem;line-height:1.3;margin:0 0 .35rem;white-space:normal;color:#fff}
+#process .thread-step p{font-family:'Inter',Arial,sans-serif;font-weight:400;font-size:.86rem;line-height:1.42;margin:0;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+#process .thread-step .yarn-ch{color:inherit}
+#process .yarn-edge{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);pointer-events:none;overflow:visible}
+#process .yarn-edge path{fill:none;stroke-linecap:round}
+@media(max-width:47.99rem){
+ #process .thread{gap:.6rem}
+ #process .thread-step{padding:.7rem .7rem .75rem;text-align:left}
+ #process .thread-step>span.yarn-num{font-size:1.35rem;margin-bottom:.22rem}
+ #process .thread-step h3{font-size:.72rem;letter-spacing:.07em}
+ #process .thread-step p{font-size:.8rem;line-height:1.4}
+}
+@media(max-width:23rem){#process .thread{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+/* Computer only: phone-style gradient quote button + slightly larger gift card */
+@media(min-width:48rem){
+ .hero-actions .lbl-m{display:inline}.hero-actions .lbl-d{display:none}
+ .hero-actions #heroSecondary{position:relative;overflow:hidden;isolation:isolate;color:#fff;border:0;font-weight:800;letter-spacing:.01em;text-shadow:0 1px 10px rgba(20,0,40,.6);background:#4b22a8;animation:qGlow 3.6s ease-in-out infinite;text-decoration:none}
+ .hero-actions #heroSecondary:before{content:'';position:absolute;top:0;bottom:0;left:0;width:200%;z-index:-2;background:linear-gradient(90deg,#4f23b3 0%,#8a3bd6 12.5%,#d4458f 25%,#f08a5d 37.5%,#4f23b3 50%,#8a3bd6 62.5%,#d4458f 75%,#f08a5d 87.5%,#4f23b3 100%);animation:qFlow 7s linear infinite;will-change:transform}
+ .hero-actions #heroSecondary:after{content:'';display:block;position:absolute;top:0;bottom:0;left:0;width:34%;z-index:-1;background:linear-gradient(90deg,transparent,rgba(255,236,180,.42),transparent);animation:qShine 4.6s ease-in-out infinite;will-change:transform}
+ .gift-card-visual{max-width:28rem}
+}
+@media(min-width:48rem) and (prefers-reduced-motion:reduce){.hero-actions #heroSecondary:before,.hero-actions #heroSecondary:after{animation:none!important}}
+
+/* Newsletter signup above the footer */
+.newsletter-section{padding:1.6rem 0 1.8rem}
+.newsletter-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:1.2rem 2rem;align-items:center;padding:1.15rem 1.4rem;border:1px solid rgba(232,196,120,.32);border-radius:.9rem;background:linear-gradient(160deg,rgba(14,9,28,.84),rgba(8,6,18,.82));box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.newsletter-eyebrow{display:block;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#ffd98a;margin-bottom:.3rem}
+.newsletter-copy h2{font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.2;margin:0 0 .3rem;color:#fff}
+.newsletter-copy p{margin:0;font-size:.88rem;line-height:1.5;color:#e4dbcf}
+.newsletter-label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.newsletter-row{display:flex;gap:.55rem;align-items:stretch}
+.newsletter-row input[type=email]{flex:1 1 auto;min-width:0;min-height:2.9rem;padding:.6rem .9rem;border-radius:.6rem;border:1px solid rgba(255,220,131,.35);background:rgba(6,8,18,.75);color:#fff7eb;font:inherit;font-size:.95rem}
+.newsletter-row input[type=email]::placeholder{color:#b9b0a3}
+.newsletter-row input[type=email]:focus{outline:2px solid #ffd98a;outline-offset:1px}
+.newsletter-row .cta{flex:0 0 auto;width:auto;min-height:2.9rem;justify-content:center;padding:.6rem 1.3rem}
+.newsletter-status{margin:.45rem 0 0;font-size:.84rem;line-height:1.4;min-height:0;color:#e4dbcf}
+.newsletter-status:empty{display:none}
+.newsletter-status.success{color:#b8f5c8}.newsletter-status.error{color:#ffb3b3}
+@media(max-width:47.99rem){
+ .newsletter-section{padding:1.1rem 0 1.3rem}
+ .newsletter-box{grid-template-columns:1fr;gap:.8rem;padding:1rem .95rem;text-align:center}
+ .newsletter-copy h2{font-size:1.3rem}
+}
+
+/* 2026-12-20: make all four process boxes the same size on phone and computer */
+#process .thread{align-items:stretch;grid-auto-rows:1fr}
+#process .thread-step{height:100%}
