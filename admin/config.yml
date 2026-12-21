@@ -1,0 +1,507 @@
+backend:
+  name: github
+  repo: tazzincorp/tazzrugs-site
+  branch: main
+
+site_url: https://tazzrugs.com
+display_url: https://tazzrugs.com
+logo_url: ../assets/images/logo.jpg
+media_folder: assets/uploads
+public_folder: assets/uploads
+publish_mode: simple
+show_preview_links: true
+editor:
+  preview: false
+
+collections:
+  - label: Website
+    name: website
+    files:
+      - label: Main Website + Design
+        name: site
+        file: content/site.json
+        format: json
+        fields:
+          - label: SEO
+            name: seo
+            widget: object
+            fields:
+              - {label: Browser / Google Title, name: title, widget: string}
+              - {label: Google Description, name: description, widget: text}
+              - {label: Social Share Image, name: social_image, widget: image}
+          - label: Brand
+            name: brand
+            widget: object
+            fields:
+              - {label: Brand Name, name: name, widget: string}
+              - {label: Brand Tagline, name: tagline, widget: string}
+              - {label: Logo, name: logo, widget: image}
+          - label: Announcement Bar
+            name: announcement
+            widget: object
+            fields:
+              - {label: Show Announcement, name: enabled, widget: boolean, default: true}
+              - {label: Announcement Text, name: text, widget: string}
+              - {label: Link Text, name: link_text, widget: string, required: false}
+              - {label: Link Target, name: link_target, widget: string, hint: "Use a section link such as #drops or a full URL."}
+          - label: Hero / Opening
+            name: hero
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - label: Main Headline Lines
+                name: headline_lines
+                widget: list
+                field: {label: Headline Line, name: line, widget: string}
+              - {label: Supporting Text, name: subline, widget: text}
+              - {label: First Button Text, name: primary_label, widget: string}
+              - {label: First Button Target, name: primary_target, widget: string}
+              - {label: Second Button Text, name: secondary_label, widget: string}
+              - {label: Second Button Text (phones only), name: secondary_label_mobile, widget: string, required: false, hint: "What the quote button says on phones, e.g. Get a Free Custom Quote →"}
+              - {label: Second Button Target, name: secondary_target, widget: string}
+              - {label: Small Proof Line, name: proof_text, widget: string}
+              - {label: Hero Rug Image, name: image, widget: image}
+              - {label: Hero Image Alt Text, name: image_alt, widget: string}
+              - label: Hero Image Fit
+                name: image_fit
+                widget: select
+                options: [contain, cover, fill]
+              - label: Hero Image Position
+                name: image_position
+                widget: select
+                options: [center, top, bottom, left, right]
+              - {label: Hero Image Zoom, name: image_zoom, widget: number, value_type: float, min: 0.7, max: 1.5, step: 0.02}
+              - {label: Product ID Opened When Hero Is Clicked, name: image_product_id, widget: string, required: false}
+              - {label: Image Caption Left, name: caption_left, widget: string}
+              - {label: Image Caption Right, name: caption_right, widget: string}
+          - label: Studio Strip Items
+            name: studio_strip
+            widget: list
+            field: {label: Item, name: item, widget: string}
+          - label: Section Order + Visibility
+            name: sections
+            widget: list
+            summary: "{{fields.label}}"
+            hint: "Drag these rows to reorder the website. Turn Show Section off to hide one."
+            fields:
+              - label: Section ID
+                name: id
+                widget: select
+                options:
+                  - {label: Finished Rugs, value: drops}
+                  - {label: Past Work, value: past}
+                  - {label: Styles, value: styles}
+                  - {label: Process, value: process}
+                  - {label: Custom Orders, value: quote}
+                  - {label: Gift Cards, value: gift}
+                  - {label: Gallery, value: proof}
+                  - {label: Reviews, value: reviews}
+                  - {label: FAQ, value: faq}
+              - {label: Navigation Label, name: label, widget: string}
+              - {label: Show Section, name: enabled, widget: boolean, default: true}
+          - label: Finished Rugs Section
+            name: drops
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false, hint: "Exact phrase from the heading to show in gold."}
+              - {label: Supporting Text, name: lede, widget: text}
+              - {label: Phone Swipe Hint, name: mobile_hint, widget: string}
+          - label: Past Work / Sold Section
+            name: past
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+              - {label: Empty-State Text, name: empty_text, widget: string}
+          - label: Styles / Possibilities Section
+            name: styles
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+              - label: Style Items
+                name: items
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: Name, name: title, widget: string}
+                  - {label: Description, name: text, widget: text}
+              - label: Capability Notes
+                name: capability_notes
+                widget: list
+                field: {label: Note, name: note, widget: string}
+          - label: Process Section
+            name: process
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+              - label: Process Steps
+                name: steps
+                widget: list
+                summary: "{{fields.number}} — {{fields.title}}"
+                fields:
+                  - {label: Number, name: number, widget: string}
+                  - {label: Step Title, name: title, widget: string}
+                  - {label: Step Text, name: text, widget: text}
+          - label: Newsletter Signup (above footer)
+            name: newsletter
+            widget: object
+            required: false
+            fields:
+              - {label: Small Label, name: eyebrow, widget: string, required: false}
+              - {label: Heading, name: heading, widget: string, required: false}
+              - {label: Text, name: text, widget: text, required: false}
+              - {label: Email Placeholder, name: placeholder, widget: string, required: false}
+              - {label: Button Label, name: button_label, widget: string, required: false}
+              - {label: Success Message, name: success_text, widget: string, required: false}
+          - label: Custom Quote Section + Form
+            name: quote
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Intro Text, name: intro, widget: text}
+              - {label: "Intro Text (phones, short version)", name: intro_mobile, widget: text, required: false, hint: "Shorter wording (about 2 lines) shown only on phones. Leave blank to use the full intro."}
+              - label: Important Notes
+                name: notes
+                widget: list
+                fields:
+                  - {label: Label, name: label, widget: string}
+                  - {label: Text, name: text, widget: text}
+                  - {label: "Short Summary (phones — shown on the collapsed row)", name: short, widget: string, required: false, hint: "A few words, e.g. 1–4 weeks. Phones show the label plus this summary and open the full text when tapped."}
+              - label: Mini Feature Notes
+                name: mini_items
+                widget: list
+                fields:
+                  - {label: Title, name: title, widget: string}
+                  - {label: Text, name: text, widget: text}
+              - {label: No-Pressure Line (shown above the quote form), name: no_pressure, widget: string, required: false, hint: "Short, friendly line telling visitors a quote is free and they are not committing to buy."}
+              - {label: Submit Button Text, name: submit_label, widget: string}
+              - {label: Form Note, name: form_note, widget: text}
+              - label: Form Labels + Placeholders
+                name: fields
+                widget: object
+                fields:
+                  - {label: Name Field Label, name: name_label, widget: string}
+                  - {label: Contact Field Label, name: contact_label, widget: string, hint: "Customer enters either email or text number in one field."}
+                  - {label: Contact Field Placeholder, name: contact_placeholder, widget: string}
+                  - {label: Rug Type Label, name: style_label, widget: string}
+                  - {label: Size Label, name: size_label, widget: string}
+                  - {label: Budget Label, name: budget_label, widget: string}
+                  - {label: Reference Link Label, name: reference_label, widget: string}
+                  - {label: Reference Link Placeholder, name: reference_placeholder, widget: string}
+                  - {label: Upload Label, name: upload_label, widget: string}
+                  - {label: Upload Help Text, name: upload_help, widget: string}
+                  - {label: Second Upload Label, name: upload_two_label, widget: string}
+                  - {label: Intended Use Label, name: use_label, widget: string}
+                  - {label: Intended Use Placeholder, name: use_placeholder, widget: string}
+                  - {label: Shipping Notes Label, name: shipping_label, widget: string}
+                  - {label: Shipping Notes Placeholder, name: shipping_placeholder, widget: string}
+                  - {label: Idea Label, name: idea_label, widget: string}
+                  - {label: Idea Placeholder, name: idea_placeholder, widget: text}
+                  - {label: Wall-Hangable Checkbox Text, name: wall_label, widget: string}
+                  - {label: Gift Packing Checkbox Text, name: gift_label, widget: string}
+                  - {label: Mirror Build Checkbox Text, name: mirror_label, widget: string}
+                  - {label: Custom Policy Acknowledgement, name: policy_label, widget: text}
+                  - {label: Quote Approval Acknowledgement, name: approval_label, widget: text}
+              - label: Rug Type Choices
+                name: style_options
+                widget: list
+                field: {label: Choice, name: choice, widget: string}
+              - label: Size Choices
+                name: size_options
+                widget: list
+                field: {label: Choice, name: choice, widget: string}
+              - label: Budget Choices
+                name: budget_options
+                widget: list
+                field: {label: Choice, name: choice, widget: string}
+              - label: Intended Use Choices
+                name: use_options
+                widget: list
+                field: {label: Choice, name: choice, widget: string}
+              - {label: Success Heading, name: success_title, widget: string}
+              - {label: Success Message, name: success_text, widget: text}
+          - label: Gift Card Section
+            name: gift
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+              - label: Gift Points
+                name: points
+                widget: list
+                field: {label: Point, name: point, widget: string}
+              - {label: Add Button Text, name: button_label, widget: string}
+              - {label: Gift Card Artwork Title, name: card_title, widget: string}
+              - {label: Gift Card Artwork Text, name: card_text, widget: text}
+              - {label: Gift Card Image, name: card_image, widget: image}
+              - {label: Gift Card Logo, name: card_logo, widget: image}
+              - label: Gift Card Amounts
+                name: amounts
+                widget: list
+                summary: "{{fields.label}}"
+                fields:
+                  - {label: Display Label, name: label, widget: string}
+                  - {label: Dollar Value, name: value, widget: number, value_type: float, min: 0}
+                  - {label: Shopify Variant ID, name: variant_id, widget: string, required: false}
+          - label: Gallery Section
+            name: gallery
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+          - label: Reviews / Customer Feedback Section
+            name: reviews
+            widget: object
+            fields:
+              - {label: Show Reviews Content, name: enabled, widget: boolean, default: true}
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - {label: Gold Accent Phrase, name: accent_phrase, widget: string, required: false}
+              - {label: Supporting Text, name: lede, widget: text}
+              - label: Review Items
+                name: items
+                widget: list
+                summary: "{{fields.label}}"
+                fields:
+                  - {label: Stars / Rating Text, name: stars, widget: string}
+                  - {label: Quote, name: quote, widget: text}
+                  - {label: Label / Customer Name, name: label, widget: string}
+          - label: FAQ Section
+            name: faq
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Section Heading, name: title, widget: string}
+              - label: Questions + Answers
+                name: items
+                widget: list
+                summary: "{{fields.question}}"
+                fields:
+                  - {label: Question, name: question, widget: string}
+                  - {label: Answer, name: answer, widget: text}
+          - label: Contact + Socials
+            name: contact
+            widget: object
+            fields:
+              - {label: Small Heading, name: eyebrow, widget: string}
+              - {label: Main Heading, name: title, widget: string}
+              - {label: Supporting Text, name: intro, widget: text}
+              - {label: Email, name: email, widget: string}
+              - {label: Phone Display, name: phone_display, widget: string}
+              - {label: Phone SMS Number, name: phone_sms, widget: string, hint: "Example: +15614246593"}
+              - {label: Website Domain, name: domain, widget: string}
+              - {label: Instagram Handle, name: instagram_handle, widget: string}
+              - {label: Instagram URL, name: instagram_url, widget: string}
+              - {label: TikTok Handle, name: tiktok_handle, widget: string}
+              - {label: TikTok URL, name: tiktok_url, widget: string}
+              - {label: Facebook Label, name: facebook_label, widget: string}
+              - {label: Facebook URL, name: facebook_url, widget: string}
+              - {label: YouTube Label, name: youtube_label, widget: string}
+              - {label: YouTube Handle, name: youtube_handle, widget: string}
+              - {label: YouTube URL, name: youtube_url, widget: string}
+              - {label: Location, name: location, widget: string}
+              - {label: Footer Label, name: footer_label, widget: string}
+          - label: Design + Animation Controls
+            name: theme
+            widget: object
+            fields:
+              - {label: Page Background, name: background, widget: color}
+              - {label: Product / Panel Color, name: panel, widget: color}
+              - {label: Alternate Panel Color, name: panel_alt, widget: color}
+              - {label: Main Text Color, name: text, widget: color}
+              - {label: Muted Text Color, name: muted, widget: color}
+              - {label: Main Gold, name: gold, widget: color}
+              - {label: Bright Gold, name: gold_bright, widget: color}
+              - {label: Border Color / Opacity CSS, name: line, widget: string, hint: "Advanced but still no-code. Example: rgba(255,220,131,.44)"}
+              - label: Headline Moving Colors
+                name: headline_colors
+                widget: list
+                field: {label: Color, name: color, widget: color}
+              - {label: Headline Color Cycle Speed (seconds), name: headline_speed_seconds, widget: number, value_type: float, min: 0.8, max: 12, step: 0.1}
+              - {label: Galaxy Background Image, name: galaxy_image, widget: image}
+              - {label: Galaxy Brightness / Opacity, name: galaxy_opacity, widget: number, value_type: float, min: 0, max: 1, step: 0.05}
+              - {label: Galaxy Drift Speed (seconds), name: galaxy_drift_seconds, widget: number, value_type: float, min: 10, max: 120, step: 1}
+              - {label: Near Five-Point Star Texture, name: stars_near_image, widget: image}
+              - {label: Far Five-Point Star Texture, name: stars_far_image, widget: image}
+              - {label: Star Size Scale, name: star_size_scale, widget: number, value_type: float, min: 0.55, max: 1.8, step: 0.05}
+              - {label: Star Density Scale, name: star_density_scale, widget: number, value_type: float, min: 0.55, max: 1.8, step: 0.05}
+              - {label: "Phones — Warp-Speed Intro (plays once per visit)", name: warp_intro, widget: boolean, default: true, required: false}
+              - {label: "Phones — Twinkling Stars (off = still stars)", name: star_twinkle, widget: boolean, default: true, required: false}
+              - {label: "Phones — Twinkle Star Amount (0 hides them, 1 is normal)", name: star_density, widget: number, value_type: float, min: 0, max: 2, step: 0.1, default: 1, required: false}
+              - {label: Star Opacity, name: star_opacity, widget: number, value_type: float, min: 0, max: 1, step: 0.05}
+              - {label: Near Star Drift Speed (seconds), name: star_speed_near_seconds, widget: number, value_type: float, min: 30, max: 360, step: 5}
+              - label: Body Font
+                name: body_font
+                widget: select
+                options: [Inter, Manrope, Bricolage Grotesque, Cormorant Garamond, DM Sans, Montserrat, Playfair Display, Cinzel, Oswald, Poppins, Lora, Bebas Neue]
+              - label: Heading Font
+                name: heading_font
+                widget: select
+                options: [Inter, Manrope, Bricolage Grotesque, Cormorant Garamond, DM Sans, Montserrat, Playfair Display, Cinzel, Oswald, Poppins, Lora, Bebas Neue]
+              - {label: Body Text Size Scale, name: body_size_scale, widget: number, value_type: float, min: 0.8, max: 1.3, step: 0.05}
+              - {label: Heading Size Scale, name: heading_size_scale, widget: number, value_type: float, min: 0.8, max: 1.35, step: 0.05}
+
+      - label: Finished Rug Listings
+        name: products
+        file: content/products.json
+        format: json
+        fields:
+          - label: Rugs
+            name: products
+            widget: list
+            allow_add: true
+            allow_delete: true
+            summary: "{{fields.title}} — ${{fields.price}}"
+            hint: "Drag to reorder. You can add, remove, hide, rename, reprice, and replace photos without touching code."
+            fields:
+              - {label: Internal ID, name: id, widget: string, hint: "Keep IDs short and unique. Existing IDs should normally stay unchanged."}
+              - {label: Show Listing, name: enabled, widget: boolean, default: true}
+              - label: Listing Status
+                name: status
+                widget: select
+                default: available
+                options:
+                  - {label: Available — show in Finished Rugs, value: available}
+                  - {label: Sold — move automatically to Past Work, value: sold}
+                  - {label: Hidden — do not show publicly, value: hidden}
+              - {label: Rug Name, name: title, widget: string}
+              - {label: Price, name: price, widget: number, value_type: float, min: 0}
+              - {label: Photo, name: image, widget: image}
+              - {label: Photo Alt Text, name: alt, widget: string}
+              - label: Photo Fit
+                name: image_fit
+                widget: select
+                default: contain
+                options: [contain, cover, fill]
+              - label: Photo Position
+                name: image_position
+                widget: select
+                default: center
+                options: [center, top, bottom, left, right]
+              - {label: Photo Zoom, name: image_zoom, widget: number, value_type: float, min: 0.7, max: 1.5, step: 0.02}
+              - {label: Material, name: material, widget: string}
+              - {label: Shape, name: shape, widget: string}
+              - {label: Size, name: size, widget: string}
+              - {label: Stock / Internal Note, name: stock, widget: string, required: false}
+              - {label: Customer-Facing Stock Label, name: stock_label, widget: string}
+              - {label: Product Description, name: description, widget: text}
+              - {label: Shopify Product ID, name: shopify_product_id, widget: string, required: false, hint: "Optional reference only; this is not used as the checkout variant ID."}
+              - {label: Shopify Variant ID, name: variant_id, widget: string, required: false, hint: "Required for live Shopify checkout. This is a variant ID, not a product ID."}
+              - {label: Pull Photo From Shopify When Synced, name: sync_photo_from_shopify, widget: boolean, default: false, required: false, hint: "Turn on to use the Shopify product image automatically once live Shopify sync is connected."}
+              - label: Color / Style Options (optional multi-variant)
+                name: variants
+                widget: list
+                required: false
+                allow_add: true
+                allow_delete: true
+                summary: "{{fields.name}} — {{fields.variant_id}}"
+                fields:
+                  - {label: Option Name, name: name, widget: string}
+                  - {label: Shopify Variant ID, name: variant_id, widget: string}
+                  - {label: Price Override (optional), name: price, widget: number, value_type: float, required: false}
+
+      - label: Website Photos / Gallery
+        name: gallery
+        file: content/gallery.json
+        format: json
+        fields:
+          - label: Featured Gallery Photos (main page shows the first 4)
+            name: gallery
+            widget: list
+            allow_add: true
+            allow_delete: true
+            summary: "{{fields.alt}}"
+            fields:
+              - {label: Photo, name: image, widget: image}
+              - {label: Alt Text, name: alt, widget: string}
+              - label: Image Fit
+                name: fit
+                widget: select
+                default: contain
+                options: [contain, cover, fill]
+              - label: Image Position
+                name: position
+                widget: select
+                default: center
+                options: [center, top, bottom, left, right]
+              - {label: Image Zoom, name: zoom, widget: number, value_type: float, min: 0.7, max: 1.5, step: 0.02}
+
+      - label: Shopify Connection
+        name: commerce
+        file: content/commerce.json
+        format: json
+        fields:
+          - {label: Shopify Store Domain (yourstore.myshopify.com), name: shopify_domain, widget: string, hint: "The .myshopify.com address cart links are sent to. Must NOT be tazzrugs.com once tazzrugs.com points at this website."}
+          - {label: Shopify Checkout Domain, name: checkout_domain, widget: string, hint: "Do not guess this. Use the verified Shopify checkout domain when we connect checkout."}
+          - {label: Checkout Verified / Live, name: shopify_connected, widget: boolean, default: false, hint: "Leave OFF until checkout has been tested end-to-end."}
+          - {label: Gift Packing Price, name: gift_packing_price, widget: number, value_type: float, min: 0}
+          - {label: Free Shipping Threshold, name: free_shipping_threshold, widget: number, value_type: float, min: 0}
+          - {label: Standard Shipping Rate, name: standard_shipping_rate, widget: number, value_type: float, min: 0}
+          - {label: Shipping Region Label, name: shipping_region, widget: string}
+          - {label: Product Price Source, name: price_source, widget: string, hint: "Recommended: shopify_when_connected"}
+          - {label: Gift Packing Shopify Variant ID, name: gift_packing_variant_id, widget: string, required: false}
+          - {label: Checkout Source Tag, name: checkout_source, widget: string}
+
+  - label: Policies
+    name: policies
+    files:
+      - label: Website Policies
+        name: policy_content
+        file: content/policies.json
+        format: json
+        fields:
+          - label: Shipping Policy
+            name: shipping
+            widget: object
+            fields: &policy_fields
+              - {label: Policy Title, name: title, widget: string}
+              - {label: Intro, name: intro, widget: text}
+              - label: Sections
+                name: sections
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: Section Heading, name: title, widget: string}
+                  - label: Paragraphs
+                    name: paragraphs
+                    widget: list
+                    required: false
+                    field: {label: Paragraph, name: paragraph, widget: text}
+                  - label: Bullets
+                    name: bullets
+                    widget: list
+                    required: false
+                    field: {label: Bullet, name: bullet, widget: text}
+          - label: Refund & Return Policy
+            name: refund
+            widget: object
+            fields: *policy_fields
+          - label: Privacy Policy
+            name: privacy
+            widget: object
+            fields: *policy_fields
+          - label: Terms of Service
+            name: terms
+            widget: object
+            fields: *policy_fields
+          - label: Contact Information
+            name: contact
+            widget: object
+            fields: *policy_fields
+
