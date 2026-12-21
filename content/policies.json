@@ -1,0 +1,278 @@
+{
+  "shipping": {
+    "title": "Shipping Policy",
+    "intro": "TAZZRUGS ships finished rugs and completed custom orders with tracking whenever available.",
+    "sections": [
+      {
+        "title": "U.S. standard shipping",
+        "paragraphs": [
+          "Standard shipping is $6.95 for qualifying U.S. orders under $75. Qualifying U.S. orders of $75 or more receive free standard shipping."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Ready-to-ship rugs",
+        "paragraphs": [
+          "In-stock finished rugs are generally prepared for shipment within 1–3 business days after the order is confirmed."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Custom rugs",
+        "paragraphs": [
+          "Most custom orders take approximately 1–4 weeks to make after the design, quote, and production details are approved. The build timeline is separate from carrier transit time."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Tracking and delivery",
+        "paragraphs": [
+          "When tracking is available, it is provided after the order is shipped. Carrier scan timing and delivery estimates are controlled by the carrier after the package is accepted."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Damaged or lost packages",
+        "paragraphs": [
+          "If a package arrives damaged, contact TAZZRUGS promptly and preserve the shipping box, packing materials, and item so the claim can be documented. Damage-related refund requests for custom orders must follow the 48-hour photo requirement in the Refund & Return Policy.",
+          "For packages marked delivered but not received, check the delivery location and contact the carrier first. TAZZRUGS will provide available shipment information to help with a carrier claim."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Incorrect shipping addresses",
+        "paragraphs": [
+          "Customers are responsible for providing a complete and accurate shipping address. Additional shipping charges caused by an incorrect or incomplete address may be the customer’s responsibility."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "International shipping",
+        "paragraphs": [
+          "International availability, carrier options, taxes, duties, and shipping charges may vary by destination. If international checkout is offered, the applicable charges are shown or confirmed before shipment."
+        ],
+        "bullets": []
+      }
+    ]
+  },
+  "refund": {
+    "title": "Refund & Return Policy",
+    "intro": "Thank you for choosing TAZZRUGS. Because our rugs are hand-tufted works of art, we have specific guidelines to ensure a fair process for both the artist and the customer.",
+    "sections": [
+      {
+        "title": "1. Custom Orders (Commissioned Pieces)",
+        "paragraphs": [
+          "Due to the personalized nature of custom-tufted rugs, all custom orders are Final Sale. We do not offer returns, exchanges, or refunds on custom work once production has begun."
+        ],
+        "bullets": [
+          "Exceptions: A refund or replacement will only be issued if the item arrives damaged or if you received the incorrect item.",
+          "Damage Proof: To qualify for a damage-related refund, you must email us within 48 hours of delivery with clear photographic proof of the damaged shipping box and the item itself."
+        ]
+      },
+      {
+        "title": "2. In-Stock Items (Ready-to-Ship)",
+        "paragraphs": [
+          "If you purchased a pre-made rug directly from our In-Stock shop:"
+        ],
+        "bullets": [
+          "You have 7 days from the date of delivery to request a return.",
+          "To be eligible, the rug must be in the original, unused condition it was received in.",
+          "Customers are responsible for all return shipping arrangements and costs."
+        ]
+      },
+      {
+        "title": "3. Handmade & Color Disclaimer",
+        "paragraphs": [
+          "Please note that each rug is uniquely hand-tufted."
+        ],
+        "bullets": [
+          "Variations: Slight variations in yarn height, texture, and detail are not defects but a characteristic of the handmade process.",
+          "Color: We cannot guarantee that your phone or monitor’s screen display of a color will be a 100% match to the physical yarn. Refunds will not be issued for minor color shade discrepancies."
+        ]
+      },
+      {
+        "title": "4. Final Sale Items",
+        "paragraphs": [
+          "Any items purchased under a Final Sale promotion, Seconds (discounted items with minor flaws), or cleared from inventory are strictly non-refundable and cannot be returned."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "5. Inspection & Refund Process",
+        "paragraphs": [
+          "All returned items must be inspected before a refund is officially issued."
+        ],
+        "bullets": [
+          "Once your return is received and inspected, we will notify you of the approval or rejection of your refund.",
+          "We will keep you updated throughout this process via email or SMS.",
+          "If approved, your refund will be processed to your original method of payment."
+        ]
+      },
+      {
+        "title": "6. Shipping Costs",
+        "paragraphs": [
+          "Shipping charges actually paid by the customer are final and non-refundable. If an eligible in-stock return is approved, any original shipping amount paid by the customer is not included in the refund. Orders that qualified for free standard shipping are not charged an invented original-shipping deduction."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "7. How to Start a Request",
+        "paragraphs": [
+          "To initiate a return or report a damaged custom order, contact TAZZRUGS at tazzrugs@gmail.com."
+        ],
+        "bullets": [
+          "Subject line: Return Request - [Your Order Number]"
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "This policy explains how TAZZRUGS handles information provided through the website, custom quote requests, and Shopify checkout.",
+    "sections": [
+      {
+        "title": "Information we collect",
+        "paragraphs": [
+          "TAZZRUGS may receive information you provide when requesting a custom quote, contacting us, placing an order, or communicating about an order. This can include your name, email address, text number, shipping details, design notes, reference images, and order information."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "How information is used",
+        "paragraphs": [
+          "Information is used to respond to quote requests, create and fulfill orders, communicate about designs and delivery, provide customer service, prevent fraud or misuse, and maintain business records."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Shopify and service providers",
+        "paragraphs": [
+          "Finished-rug and gift-card checkout is handled through Shopify. Information needed to process payment, fulfill orders, deliver packages, or operate the website may be handled by Shopify, payment providers, shipping carriers, website hosting providers, and other service providers used for those purposes."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Reference images and customer photos",
+        "paragraphs": [
+          "Reference images submitted for custom work are used to review and produce the requested design. Finished-rug photos or customer-submitted photos may only be used for portfolio or social-media purposes when TAZZRUGS has a reasonable basis to do so and subject to any agreement made with the customer."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Data retention and security",
+        "paragraphs": [
+          "TAZZRUGS keeps business and order information for as long as reasonably needed for fulfillment, support, legal, accounting, fraud-prevention, and recordkeeping purposes. No website or online service can guarantee absolute security."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Contact",
+        "paragraphs": [
+          "Privacy questions can be sent to tazzrugs@gmail.com."
+        ],
+        "bullets": []
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "intro": "These terms apply to use of the TAZZRUGS website, finished-rug purchases, and custom rug commissions.",
+    "sections": [
+      {
+        "title": "Handmade products",
+        "paragraphs": [
+          "TAZZRUGS rugs are handmade. Small differences in yarn height, carving, texture, edge shape, or color are part of the hand-tufted process and are not automatically defects. Screen colors can also differ from physical yarn colors."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Custom orders",
+        "paragraphs": [
+          "Custom pieces are quoted individually. The design direction, price, approximate timeline, and requested specifications are confirmed before production. Once production has begun, custom orders are final sale except for qualifying damage or incorrect-item claims described in the Refund & Return Policy."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Ready-to-ship items",
+        "paragraphs": [
+          "Eligible in-stock items may be returned only under the conditions and time limits stated in the Refund & Return Policy. Final Sale, Seconds, and clearance items are non-returnable."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Customer-provided artwork and intellectual property",
+        "paragraphs": [
+          "Customers are responsible for having the right to submit and request use of logos, artwork, photographs, trademarks, characters, or other material they provide. TAZZRUGS may decline a design request when appropriate."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Shipping and delivery",
+        "paragraphs": [
+          "Shipping charges, free-shipping eligibility, processing expectations, tracking, damaged shipments, and address responsibilities are governed by the Shipping Policy. Carrier delays after shipment are outside TAZZRUGS direct control."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Photos, reviews, and portfolio use",
+        "paragraphs": [
+          "TAZZRUGS may display its own photographs of completed work as examples of craftsmanship and past work, subject to any specific privacy arrangement made with the customer. Customer reviews should not be represented as genuine unless they were actually provided by a customer."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Contact",
+        "paragraphs": [
+          "Questions about these terms can be sent to tazzrugs@gmail.com."
+        ],
+        "bullets": []
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Information",
+    "intro": "TAZZRUGS is a South Florida hand-tufted rug studio.",
+    "sections": [
+      {
+        "title": "Customer contact",
+        "paragraphs": [
+          "Email: tazzrugs@gmail.com",
+          "Text only: (561) 424-6593"
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Social media",
+        "paragraphs": [],
+        "bullets": [],
+        "links": [
+          {
+            "platform": "Instagram",
+            "label": "@tazzrugs",
+            "url": "https://instagram.com/tazzrugs"
+          },
+          {
+            "platform": "TikTok",
+            "label": "@tazzrugs",
+            "url": "https://www.tiktok.com/@tazzrugs"
+          },
+          {
+            "platform": "Facebook",
+            "label": "TAZZRUGS",
+            "url": "https://www.facebook.com/share/1DXS21S9f3/?mibextid=wwXIfr"
+          },
+          {
+            "platform": "YouTube",
+            "label": "@tazzrugs",
+            "url": "https://www.youtube.com/@tazzrugs"
+          },
+          {
+            "platform": "Snapchat",
+            "label": "tazzrugs",
+            "url": "https://www.snapchat.com/add/tazzrugs"
+          }
+        ]
+      }
+    ]
+  }
+}

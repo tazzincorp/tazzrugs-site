@@ -1,0 +1,33 @@
+{
+  "slideshow": [],
+  "gallery": [
+    {
+      "image": "./assets/images/gallery-01.jpg",
+      "alt": "TAZZRUGS proof gallery piece 1",
+      "fit": "contain",
+      "position": "center",
+      "zoom": 1.0
+    },
+    {
+      "image": "./assets/images/gallery-02.jpg",
+      "alt": "TAZZRUGS proof gallery piece 2",
+      "fit": "contain",
+      "position": "center",
+      "zoom": 1.0
+    },
+    {
+      "image": "./assets/images/gallery-03.jpg",
+      "alt": "TAZZRUGS proof gallery piece 3",
+      "fit": "contain",
+      "position": "center",
+      "zoom": 1.0
+    },
+    {
+      "image": "./assets/images/gallery-04.jpg",
+      "alt": "TAZZRUGS proof gallery piece 4",
+      "fit": "contain",
+      "position": "center",
+      "zoom": 1.0
+    }
+  ]
+}

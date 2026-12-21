@@ -1,0 +1,12 @@
+{
+  "shopify_domain": "checkout.tazzrugs.com",
+  "checkout_domain": "checkout.tazzrugs.com",
+  "shopify_connected": true,
+  "gift_packing_price": 10,
+  "gift_packing_variant_id": "69164389466341",
+  "checkout_source": "tazzrugs_custom_site",
+  "free_shipping_threshold": 75,
+  "standard_shipping_rate": 6.95,
+  "shipping_region": "United States",
+  "price_source": "shopify_when_connected"
+}

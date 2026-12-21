@@ -1,0 +1,473 @@
+{
+  "seo": {
+    "title": "TAZZRUGS | Custom Rugs, Floor Rugs & Mirror Rugs",
+    "description": "South Florida custom hand-tufted rugs in any design: pet portrait, logo, mirror, and floor rugs, plus car mats. Get a free custom quote.",
+    "social_image": "./assets/images/og-preview-winter.jpg"
+  },
+  "brand": {
+    "name": "TAZZRUGS",
+    "tagline": "Custom Hand-Tufted Art",
+    "logo": "./assets/images/logo.jpg"
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Free standard shipping $75+ · Custom orders 1–4 weeks",
+    "link_text": "Shop finished rugs ↗",
+    "link_target": "#drops"
+  },
+  "hero": {
+    "eyebrow": "South Florida · Custom hand-tufted rugs",
+    "headline_lines": [
+      "Your Room.",
+      "Your Memory.",
+      "Your Rug."
+    ],
+    "subline": "One-of-one custom rugs and finished hand-tufted pieces made to turn a room, memory, pet, brand, or gift into something you can actually live with.",
+    "primary_label": "Shop Finished Rugs",
+    "primary_target": "#drops",
+    "secondary_label": "Request a Custom Rug Quote",
+    "secondary_label_mobile": "Get a Free Custom Quote →",
+    "secondary_target": "#quote",
+    "proof_text": "Hand-tufted in South Florida · Made one piece at a time",
+    "image": "./assets/images/hero-hearts.webp",
+    "image_alt": "TAZZRUGS red and pink hand-tufted heart rugs",
+    "image_product_id": "heart-eye",
+    "caption_left": "The studio collection",
+    "caption_right": "Tufted. Carved. Finished.",
+    "image_fit": "contain",
+    "image_position": "center",
+    "image_zoom": 1.08
+  },
+  "studio_strip": [
+    "Floor art",
+    "Personal gifts",
+    "Custom ideas"
+  ],
+  "sections": [
+    {
+      "id": "drops",
+      "label": "Finished Rugs",
+      "enabled": true
+    },
+    {
+      "id": "past",
+      "label": "Past Work",
+      "enabled": true
+    },
+    {
+      "id": "styles",
+      "label": "Styles",
+      "enabled": true
+    },
+    {
+      "id": "process",
+      "label": "Process",
+      "enabled": true
+    },
+    {
+      "id": "quote",
+      "label": "Custom Orders",
+      "enabled": true
+    },
+    {
+      "id": "gift",
+      "label": "Gift Cards",
+      "enabled": true
+    },
+    {
+      "id": "proof",
+      "label": "Gallery",
+      "enabled": true
+    },
+    {
+      "id": "reviews",
+      "label": "Reviews",
+      "enabled": false
+    },
+    {
+      "id": "faq",
+      "label": "FAQ",
+      "enabled": true
+    }
+  ],
+  "drops": {
+    "eyebrow": "The finished collection",
+    "title": "Finished rugs, ready to claim.",
+    "lede": "Already made, photographed, and ready for a new space. Shop the current finished collection while each piece is available.",
+    "mobile_hint": "Swipe to shop finished rugs →",
+    "accent_phrase": "ready to claim."
+  },
+  "styles": {
+    "eyebrow": "Rug possibilities",
+    "title": "Any idea can become a tufted piece.",
+    "lede": "",
+    "items": [
+      {
+        "title": "Pet Portraits",
+        "text": "Pet portraits & meaningful memories."
+      },
+      {
+        "title": "Gaming + Anime",
+        "text": "Characters, gaming tags & fandoms."
+      },
+      {
+        "title": "Sports + Team",
+        "text": "Team colors & fan favorites."
+      },
+      {
+        "title": "Logo + Business",
+        "text": "Your brand, made tactile."
+      },
+      {
+        "title": "Any Custom Artwork",
+        "text": "Drawings, names & original ideas."
+      },
+      {
+        "title": "Mirror Rugs",
+        "text": "Tufted frames around a mirror opening."
+      },
+      {
+        "title": "Custom Car Mats",
+        "text": "Custom floor mats made for your ride."
+      },
+      {
+        "title": "Mini Rugs",
+        "text": "Keychains, keyboards & desk pieces."
+      },
+      {
+        "title": "Gift Customs",
+        "text": "Something personal, made for them."
+      },
+      {
+        "title": "Gift Cards",
+        "text": "Let them choose the design."
+      }
+    ],
+    "capability_notes": [],
+    "accent_phrase": "a tufted piece."
+  },
+  "process": {
+    "eyebrow": "From idea to finished rug",
+    "title": "From idea to delivery.",
+    "lede": "Four clear steps. No guesswork.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Send the idea",
+        "text": "Upload a photo, logo, reference, or short description."
+      },
+      {
+        "number": "02",
+        "title": "Approve the plan",
+        "text": "Confirm the size, design direction, and quote."
+      },
+      {
+        "number": "03",
+        "title": "We make it",
+        "text": "Hand-tufted, carved, cleaned, backed, and finished."
+      },
+      {
+        "number": "04",
+        "title": "Ready to go",
+        "text": "Packed for your floor, mirror, or gift."
+      }
+    ],
+    "accent_phrase": "idea to delivery."
+  },
+  "quote": {
+    "eyebrow": "Request a custom rug quote",
+    "title": "Tell me the idea. I’ll build the quote.",
+    "intro": "Custom rugs are quoted individually because size, detail, shape, finishing, and the artwork itself all affect the build. Send the essentials below and upload your reference image so I can price the piece properly before production begins.",
+    "intro_mobile": "Every rug is priced individually. Send the basics and a reference image, and I’ll quote it before production.",
+    "no_pressure": "Free quote, no commitment. Just see what your rug would cost, then decide.",
+    "notes": [
+      {
+        "label": "How pricing works",
+        "text": "There is no one-size-fits-all custom price. Your final quote is based on the actual design, size, detail, shape, and finishing requested.",
+        "short": "Quoted per design"
+      },
+      {
+        "label": "Timeline",
+        "text": "Most custom orders take 1–4 weeks after the design and quote are approved, depending on size, detail, and the current queue.",
+        "short": "1–4 weeks"
+      },
+      {
+        "label": "Before production",
+        "text": "You will receive the confirmed scope, price, timing, and next steps before the rug goes into production.",
+        "short": "You approve first"
+      },
+      {
+        "label": "Shipping",
+        "text": "U.S. standard shipping is $6.95, or free on qualifying orders of $75 or more.",
+        "short": "$6.95, free over $75"
+      },
+      {
+        "label": "Custom-order policy",
+        "text": "Because custom rugs are made specifically for you, custom orders are final sale once production has begun. Damage or incorrect-item exceptions are handled under the Refund & Return Policy.",
+        "short": "Final sale once started"
+      }
+    ],
+    "mini_items": [],
+    "submit_label": "Submit Custom Rug Quote Request",
+    "form_note": "",
+    "fields": {
+      "name_label": "Name",
+      "style_label": "Rug Type",
+      "size_label": "Approx. Size",
+      "budget_label": "Budget Range",
+      "reference_label": "Reference Link (optional)",
+      "reference_placeholder": "Paste a link (optional)",
+      "idea_label": "Tell me about the idea",
+      "idea_placeholder": "Describe the design, size, and where it will be used.",
+      "gift_label": "Add upgraded gift packing +$10",
+      "upload_label": "Upload Reference Image",
+      "upload_help": "JPG, PNG, WEBP, HEIC or PDF · up to 8 MB per file",
+      "use_label": "How will the rug be used?",
+      "use_placeholder": "Floor, mirror piece, business display, gift, memorial, etc.",
+      "policy_label": "I understand that custom orders are final sale once production has begun, except for qualifying damage or incorrect-item claims.",
+      "approval_label": "I understand the final price, timing, and design details will be confirmed before production begins.",
+      "contact_label": "Email or Text Number",
+      "contact_placeholder": "Email or mobile number",
+      "scotchgard_label": "Add Scotchgard fabric protector (+$10)"
+    },
+    "style_options": [
+      "Not sure — help me decide",
+      "Pet Portrait Rug",
+      "Anime Rug",
+      "Gaming Rug",
+      "Sports Rug",
+      "Logo Rug",
+      "Custom Artwork Rug",
+      "Mirror Rug",
+      "Gift Custom Rug",
+      "Mini Keychain / Keyboard Rug"
+    ],
+    "size_options": [
+      "Mini / keychain / keyboard rug",
+      "Small simple rug",
+      "Medium room piece",
+      "Large statement rug (up to 40\" × 40\")",
+      "Mirror rug",
+      "Not sure yet"
+    ],
+    "budget_options": [
+      "Not sure — guide me",
+      "Under $150",
+      "$150–$300",
+      "$300–$500",
+      "$500+"
+    ],
+    "accent_phrase": "rug build.",
+    "success_title": "Quote request received",
+    "success_text": "Thank you. Your custom rug request has been sent to TAZZRUGS. We’ll review the details and follow up using the email or text number you provided.",
+    "use_options": [
+      "Floor rug",
+      "Mirror rug",
+      "Business / display piece",
+      "Gift",
+      "Memorial / keepsake",
+      "Mini / desk / keyboard rug",
+      "Not sure yet"
+    ]
+  },
+  "gift": {
+    "eyebrow": "Gift something personal",
+    "title": "Give them a piece that feels made for them.",
+    "lede": "Give a rug made around their pet, passion, or favorite memory — or let them choose with a TAZZRUGS e-gift card.",
+    "points": [
+      "E-gift card only",
+      "Delivered electronically",
+      "No physical card shipped"
+    ],
+    "button_label": "Add Gift Card to Cart",
+    "card_title": "Custom Rug Gift Card",
+    "card_text": "For the person whose room, setup, pet, brand, or memory deserves something nobody else can buy.",
+    "card_image": "./assets/images/tazzrugs-gift-card.jpg",
+    "card_logo": "./assets/images/logo.jpg",
+    "amounts": [
+      {
+        "label": "$10 Gift Card",
+        "value": 10,
+        "variant_id": "48578333933797"
+      },
+      {
+        "label": "$25 Gift Card",
+        "value": 25,
+        "variant_id": "48578333966565"
+      },
+      {
+        "label": "$50 Gift Card",
+        "value": 50,
+        "variant_id": "48578333999333"
+      },
+      {
+        "label": "$75 Gift Card",
+        "value": 75,
+        "variant_id": "69164393726181"
+      },
+      {
+        "label": "$100 Gift Card",
+        "value": 100,
+        "variant_id": "48578334032101"
+      },
+      {
+        "label": "$150 Gift Card",
+        "value": 150,
+        "variant_id": "69164393758949"
+      },
+      {
+        "label": "$250 Gift Card",
+        "value": 250,
+        "variant_id": "69164393791717"
+      }
+    ],
+    "delivery_options": [
+      "E-gift card"
+    ],
+    "accent_phrase": "feels made for them."
+  },
+  "gallery": {
+    "eyebrow": "The rug gallery",
+    "title": "Soft art makes a space feel different.",
+    "lede": "Four featured pieces. A quick look at the range without making you scroll forever.",
+    "meaning": "Five pieces. Five completely different ideas.",
+    "slideshow_badge": "Hand-tufted by TAZZRUGS",
+    "accent_phrase": "feel different."
+  },
+  "reviews": {
+    "enabled": true,
+    "eyebrow": "Customer feedback",
+    "title": "Made to get “where’d you get that?”",
+    "lede": "How a TAZZRUGS piece feels in a space.",
+    "items": [
+      {
+        "stars": "★★★★★",
+        "quote": "The rug made the whole room feel finished.",
+        "label": "Example · Room Statement Piece"
+      },
+      {
+        "stars": "★★★★★",
+        "quote": "Way more personal than a normal gift.",
+        "label": "Example · Gift Order"
+      },
+      {
+        "stars": "★★★★★",
+        "quote": "The carving and colors made the logo pop.",
+        "label": "Example · Logo Rug"
+      },
+      {
+        "stars": "★★★★★",
+        "quote": "It looks like artwork but still feels handmade.",
+        "label": "Example · Custom Rug"
+      }
+    ],
+    "accent_phrase": "“where’d you get that?”"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How do I clean and care for my rug?",
+        "answer": "Do not put your rug in the washing machine or dryer, and avoid soaking or bleach. Spot clean only with cold water and mild soap, vacuum with suction only (no spinning beater bar), and trim any snags with scissors instead of pulling. Newly tufted rugs naturally shed loose, sheared fibers for the first few weeks — gentle vacuuming or a fabric shaver/lint remover clears this up. You can also apply a fabric protector like Scotchgard (optional)."
+      },
+      {
+        "question": "Where is the best place to put my rug?",
+        "answer": "Hand-tufted rugs are best for indoor, dry, low-to-medium-traffic areas like bedrooms, offices, studios, and gaming setups. Avoid placing them outdoors, in damp bathrooms, or in heavy muddy entryways."
+      },
+      {
+        "question": "What materials and backing do you use?",
+        "answer": "Rugs are hand-tufted with soft, vibrant 100% acrylic yarn by default (other materials are available by request) and finished with a non-slip backing."
+      },
+      {
+        "question": "How can I check on my order progress and tracking?",
+        "answer": "Text (561) 424-6593 or email tazzrugs@gmail.com anytime with your name or order number for a progress update. As soon as your rug ships, I will send over your tracking number."
+      },
+      {
+        "question": "How do I apply a promo code or gift card?",
+        "answer": "For finished rugs, enter your promo code in your cart before clicking Secure Checkout (it carries over automatically) or enter your promo code or e-gift card in the \"Discount code or gift card\" box on Shopify checkout before paying. For custom orders, mention your promo code or gift card when you submit your quote request or before paying your invoice."
+      },
+      {
+        "question": "How does customizing a rug work?",
+        "answer": "You choose your own design, size (up to 40 × 40 inches max right now), shape, and colors — whether it's a pet portrait, logo, character, mirror rug, car mat, or original idea. Send your reference image and details through the custom quote form, and I'll send your quote and confirm the design plan with you before I start hand-tufting it."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Stay close to the craft",
+    "title": "Watch the idea come to life.",
+    "intro": "Follow the builds, the details, and the next piece off the frame.",
+    "email": "tazzrugs@gmail.com",
+    "phone_display": "(561) 424-6593",
+    "phone_sms": "+15614246593",
+    "domain": "tazzrugs.com",
+    "instagram_handle": "@tazzrugs",
+    "instagram_url": "https://instagram.com/tazzrugs",
+    "tiktok_handle": "@tazzrugs",
+    "tiktok_url": "https://www.tiktok.com/@tazzrugs",
+    "footer_label": "Hand-tufted art · South Florida",
+    "facebook_label": "Facebook",
+    "facebook_url": "https://www.facebook.com/share/1DXS21S9f3/?mibextid=wwXIfr",
+    "location": "South Florida",
+    "youtube_label": "YouTube",
+    "youtube_handle": "@tazzrugs",
+    "youtube_url": "https://www.youtube.com/@tazzrugs"
+  },
+  "theme": {
+    "background": "#080a18",
+    "panel": "#202331",
+    "panel_alt": "#181d2c",
+    "text": "#fff7eb",
+    "muted": "#d0c7ba",
+    "gold": "#d9a842",
+    "gold_bright": "#ffdc83",
+    "line": "rgba(255,220,131,.44)",
+    "headline_colors": [
+      "#ffdc83",
+      "#ff4965",
+      "#bb57ff",
+      "#5291ff",
+      "#bb57ff",
+      "#ff4965",
+      "#ffdc83"
+    ],
+    "headline_speed_seconds": 6,
+    "galaxy_image": "./assets/images/galaxy-nebula-v009.jpg",
+    "galaxy_opacity": 1,
+    "galaxy_drift_seconds": 52,
+    "stars_near_image": "./assets/images/stars-near.webp",
+    "stars_far_image": "./assets/images/stars-far.webp",
+    "star_size_scale": 0.95,
+    "star_density_scale": 1.22,
+    "star_opacity": 0.86,
+    "star_speed_near_seconds": 155,
+    "star_speed_far_seconds": 285,
+    "body_font": "Manrope",
+    "heading_font": "Bricolage Grotesque",
+    "nebula_speed_one_seconds": 24,
+    "nebula_speed_two_seconds": 31,
+    "nebula_opacity": 0,
+    "star_speed_mid_seconds": 240,
+    "star_glimmer_seconds": 12,
+    "body_size_scale": 1,
+    "heading_size_scale": 1,
+    "warp_intro": false,
+    "star_twinkle": true,
+    "star_density": 1
+  },
+  "past": {
+    "eyebrow": "Sold · Past work",
+    "title": "Pieces that already found their home.",
+    "lede": "Sold pieces, made by hand in our studio.",
+    "empty_text": "Sold pieces will appear here automatically.",
+    "accent_phrase": "found their home."
+  },
+  "newsletter": {
+    "eyebrow": "VIP list",
+    "heading": "Be first to see new rugs, drops, sales, promo codes, and giveaways.",
+    "text": "Join the TAZZRUGS list for custom rug inspiration and early access to new designs, plus sales, promo codes, and giveaways before anyone else.",
+    "placeholder": "Your email address",
+    "button_label": "Sign up",
+    "success_text": "Thanks for signing up! You'll hear about new rugs and drops first."
+  }
+}
